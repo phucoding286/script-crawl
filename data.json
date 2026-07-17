@@ -1,0 +1,15 @@
+{
+    "urls": [
+        "https://voz.vn/",
+        "https://dembuon.vn/",
+        "https://kenhsinhvien.vn/",
+        "https://tinhte.vn/",
+        "https://webnovel.vn/",
+        "https://www.xtruyen.net/",
+        "https://vanmonglau.com/",
+        "https://docln.net/",
+        "https://noveltoon.vn/vi",
+        "https://www.sachhayonline.com/"
+    ],
+    "max_sample_length": 2048
+}
