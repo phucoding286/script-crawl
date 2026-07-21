@@ -132,7 +132,11 @@ while True:
         else:
             for pack in buffer_data:
                 url, text_content = pack
-                writer.write(text_content)
+                try:
+                    writer.write(text_content)
+                except Exception as e:
+                    print(f"[!] Có lỗi khi ghi data! mã lỗi: {e}")
+                    continue
             print("[+] Đã hoàn thành quá trình ghi dữ liệu từ buffer vào disk.")
         time.sleep(max([0.1, cooldown / len(urls)]))
 
